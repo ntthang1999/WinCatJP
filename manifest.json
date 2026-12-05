@@ -1,0 +1,26 @@
+{
+  "name": "Nihongo WinCat — Đấu Trường Tiếng Nhật N5–N1",
+  "short_name": "Nihongo WinCat",
+  "description": "Học & đấu trí tiếng Nhật JLPT N5–N1: Viết nét, Ghép câu, Phát âm, SRS, AI 1v1 & Video P2P",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1e1b4b",
+  "theme_color": "#1e1b4b",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
